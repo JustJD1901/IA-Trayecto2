@@ -356,4 +356,6 @@ Ante una emergencia médica, se debe buscar atención inmediata.
 
 ---
 
+- [Semana 2 — Resumen de funciones y decisiones de uso responsable](docs/responsible-use-summary.md)
+
 Proyecto desarrollado en el contexto del proceso formativo de Riwi.
