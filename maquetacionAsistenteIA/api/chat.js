@@ -50,7 +50,7 @@ const responses = {
         }],
     },
     unknown: {
-        text: "No tengo información verificada para responder esa consulta. Puedes formular una pregunta general sobre salud o sobre los canales de dispensación de tu EPS.",
+        text: "No tengo información verificada para responder esa consulta. Puedes formular una pregunta general sobre salud o consultar con un profesional.",
         sources: [],
     },
 };

@@ -2,6 +2,8 @@
 
 **Asistente integral de salud · Trayecto de IA · Semana 2 · Trabajo individual**
 
+**Nota de la semana 3.** Este resumen documenta el alcance de la primera maqueta. La entrega actual se centra en orientación en salud y retiró el buscador de medicamentos. Las pruebas de disponibilidad se conservan para evaluar cómo se comunica esa limitación.
+
 El proyecto propone un asistente que ofrece información general de salud y ayuda a ubicar canales de consulta farmacéutica en Colombia. La versión actual es una maqueta navegable en HTML y CSS. Los formularios, las respuestas y el inventario de ejemplo son estáticos. Las decisiones de este documento servirán para implementar y probar la integración con IA.
 
 ## Funciones y uso por varias personas
