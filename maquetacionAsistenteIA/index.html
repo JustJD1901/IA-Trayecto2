@@ -12,6 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/chat.js" defer></script>
 </head>
 
 <body>
@@ -154,22 +155,42 @@
 
         <section class="interaction" aria-label="Conversación">
 
-            <form class="chat-form">
+            <div class="chat-messages" id="chat-messages" role="log"
+                aria-label="Mensajes de la conversación"></div>
+
+            <form class="chat-form" id="chat-form" action="/api/chat" method="post">
+
+                <div class="chat-model">
+                    <label for="chat-model">Modelo gratuito</label>
+                    <select id="chat-model" aria-describedby="chat-model-status" disabled>
+                        <option value="">Cargando modelos…</option>
+                    </select>
+                    <p class="helper-text" id="chat-model-status" role="status"></p>
+                    <button type="button" id="chat-reload-models" class="btn-secondary" hidden>
+                        Reintentar catálogo
+                    </button>
+                </div>
 
                 <label for="message">
                     Escribe tu consulta
                 </label>
 
-                <textarea id="message" name="message" placeholder="Cuéntanos qué necesitas..." rows="2"></textarea>
+                <textarea id="message" name="message" placeholder="Cuéntanos qué necesitas…" rows="2"
+                    aria-describedby="chat-privacy chat-count"></textarea>
 
-                <p class="helper-text">
-                    Prototipo educativo. No introduzcas
-                    información personal o médica real.
+                <p class="helper-text" id="chat-privacy">
+                    Usa datos ficticios. La aplicación no guarda un historial de consultas.
+                    Al enviar una consulta, el servidor oculta ciertos datos personales antes de enviarla a OpenRouter.
                 </p>
+
+                <p class="helper-text" id="chat-count">0 / 1000 caracteres</p>
+
+                <p class="helper-text" id="chat-status" role="status"></p>
+                <p class="chat-error" id="chat-error" role="alert"></p>
 
                 <div class="chat-actions">
 
-                    <button type="button" disabled>
+                    <button type="submit" id="chat-send" disabled>
                         Enviar ↑
                     </button>
 
@@ -210,8 +231,8 @@
             </p>
 
             <p>
-                Prototipo educativo sin IA conectada
-                ni fuentes de datos integradas.
+                Prototipo educativo. La asistencia farmacéutica usa datos ficticios.
+                El chat no consulta inventarios reales.
             </p>
 
         </footer>

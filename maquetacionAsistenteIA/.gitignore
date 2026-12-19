@@ -1,0 +1,5 @@
+# Variables locales, dependencias y metadatos del despliegue.
+.env
+.env.*
+node_modules/
+.vercel/

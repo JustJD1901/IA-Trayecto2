@@ -1,0 +1,9 @@
+{
+  "name": "health-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@openrouter/sdk": "1.5.260"
+  }
+}

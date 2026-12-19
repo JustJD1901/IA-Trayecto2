@@ -333,6 +333,59 @@ textarea {
     padding: 10px 18px;
 }
 
+/* Selector, mensajes y estados del chat. */
+
+.chat-model,
+.chat-messages {
+    display: grid;
+    gap: 10px;
+}
+
+.chat-model button {
+    justify-self: start;
+}
+
+.chat-model button[hidden] {
+    display: none;
+}
+
+.chat-messages:empty,
+#chat-model-status:empty,
+#chat-status:empty,
+.chat-error:empty {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+.chat-user-message {
+    justify-self: end;
+    border-radius: 12px;
+    padding: 12px 16px;
+    background: var(--mint);
+    max-width: 92%;
+}
+
+.chat-user-message p,
+.chat-messages .assistant-message p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.chat-messages .response-sources ul {
+    padding-inline-start: 22px;
+}
+
+.chat-error {
+    color: var(--danger);
+    font-weight: 700;
+}
+
+#chat-count {
+    text-align: right;
+}
+
 /* FORMULARIO DE SÍNTOMAS */
 
 .symptom-options {
@@ -687,3 +740,4 @@ input[type="range"] {
     }
 
 }
+
