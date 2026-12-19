@@ -1,4 +1,3 @@
-
 /* VARIABLES */
 
 :root {
@@ -211,15 +210,6 @@ button:disabled {
 
 .service-card p {
     color: var(--text-secondary);
-}
-
-.service-card button {
-    background: none;
-    border: none;
-    color: var(--primary);
-    text-align: left;
-    font-weight: bold;
-    min-height: 44px;
 }
 
 .service-card .btn-primary {
